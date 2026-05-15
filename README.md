@@ -1,4 +1,4 @@
-## Product Designer **based** in Stockholm, Sweden
+## Design Engineer **based** in Stockholm, Sweden
 
 Hej, I'm Erik. I help Bitcoin companies design better products. Currently, I'm the Lead Designer at [Hoseki](hoseki.app) and a [Human Rights Foundation Grantee](https://hrf.org/latest/hrf-grants-800-million-satoshis-to-22-freedom-tech-projects-worldwide/) working on improving ecash design within the Bitcoin ecosystem.
 
